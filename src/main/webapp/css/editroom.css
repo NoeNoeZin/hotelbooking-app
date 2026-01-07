@@ -1,0 +1,24 @@
+/* Custom Card Styles */
+.room-card {
+    transition: all 0.3s ease;
+    border-top: 8px solid;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.status-available { border-color: #10b981; }
+.status-booked { border-color: #ef4444; }
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.badge-available { background-color: #d1fae5; color: #065f46; }
+.badge-booked { background-color: #fee2e2; color: #991b1b; }

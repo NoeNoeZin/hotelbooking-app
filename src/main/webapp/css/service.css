@@ -1,0 +1,319 @@
+/*
+ * Property Listing Section အတွက် CSS Styles များ
+ */
+
+/* Main Container: list */
+.list {
+    /* အပေါ်ပိုင်းနှင့် ခြားရန်အတွက် margin */
+    margin-top: 50px;
+}
+
+/* Headings and Description: head1 */
+.head1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.head1 h1 {
+    /* Property Listing ခေါင်းစဉ် */
+    font-size: 40px;
+}
+
+.head1 p {
+    /* ဖော်ပြချက်စာသား */
+    font-size: 20px;
+    color: #666;
+    margin-top: 20px;
+}
+
+/* Filter Buttons Group: but */
+.but {
+    /* ၎င်း၏ မူရင်း CSS အတိုင်း (ညာဘက်သို့ တွန်းပို့ရန်) */
+    margin-top: -50px;
+    margin-left: 900px;
+    text-align: right;
+}
+
+.but button {
+    margin-left: 20px;
+    border: #00B98E solid 2px;
+    border-radius: 5px;
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+    background-color: white; /* Default state */
+    color: #00B98E;
+    transition: 0.5s;
+    font-size: 15px; /* Added for consistency */
+}
+
+.but button:hover {
+    background-color: #00B98E;
+    color: white;
+}
+
+.feature {
+    /* "Featured" button အတွက် အစိမ်းရောင် background */
+    background-color: #00B98E !important;
+    color: white !important;
+}
+
+/* Property Grid Container: box3 */
+.box3 {
+    width: 100%;
+    /* height: 700px; - Fixed height သည် responsive မဖြစ်ပါ၊ လိုအပ်မှသာ သုံးပါ */
+    height: auto;
+    overflow: hidden;
+}
+
+/* Property Rows: rowa, rowb */
+.rowa, .rowb {
+    width: 100%;
+    height: 325px;
+    margin-top: 25px;
+    display: flex; /* inline-flex အစား flex ကို သုံးပါ */
+    justify-content: space-between; /* နေရာလပ် မျှတစေရန် */
+    padding: 0 50px; /* ဘေးဘက် margin ကို လျှော့ချရန် */
+    box-sizing: border-box;
+}
+
+/* Property Cards: cola, colb, colc, cold, cole, colf */
+.cola, .colb, .colc, .cold, .cole, .colf {
+    width: 32%; /* 3 ကော်လံ ဖွဲ့စည်းမှုအတွက် */
+    height: 325px;
+    border: rgb(248, 246, 246) solid 1px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Card effect အတွက် */
+    overflow: hidden;
+    margin: 0; /* မလိုလားအပ်သော margin များကို ဖယ်ရှားရန် */
+    background-color: white;
+}
+
+.colb, .colc, .cole, .colf {
+    /* rowa/rowb တွင် justify-content: space-between သုံးထား၍ ဤ margin ကို လျှော့ချ သို့မဟုတ် ဖယ်ရှားနိုင်သည် */
+    margin-left: 30px; /* မူရင်းအတိုင်းထားရှိသည် */
+}
+
+.cola:hover, .colb:hover, .colc:hover, .cold:hover, .cole:hover, .colf:hover {
+    /* Hover effect */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transition: 0.5s;
+}
+
+/* Card Image */
+.cola img, .colb img, .colc img, .cold img, .cole img, .colf img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* Card Headings and Text */
+h3 {
+    padding-left: 20px;
+    margin-top: 10px;
+    font-size: 20px; /* မူရင်း h3 ကို ပြင်ဆင် */
+}
+
+.cola h3[style*="#00B98E"], .colb h3[style*="#00B98E"], .colc h3[style*="#00B98E"],
+.cold h3[style*="#00B98E"], .cole h3[style*="#00B98E"], .colf h3[style*="#00B98E"] {
+    /* ဈေးနှုန်း ခေါင်းစဉ် */
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.cola p, .colb p, .colc p, .cold p, .cole p, .colf p {
+    margin-top: 10px;
+    padding-left: 20px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* Info Bar (Sqft, Bed, Bath) */
+.info {
+    display: flex; /* flexbox ကို သုံးပါ */
+    align-items: center;
+    border-top: #00B98E dotted 1px;
+    margin-top: 10px;
+}
+
+.info div {
+    /* Squft, Bed, Bath items */
+    display: flex;
+    align-items: center;
+    justify-content: center; /* စာသားကို အလယ်ချရန် */
+    width: 33.333%;
+    height: 40px; /* အမြင်ရရှင်းစေရန် height ကို မြှင့်ထားသည် */
+    border-right: #00B98E dotted 1px;
+    box-sizing: border-box;
+    margin: 0; /* မူရင်း CSS ရှိ margin-top: -8px ကို ဖယ်ရှား */
+}
+
+.info div:last-child {
+    border-right: none;
+}
+
+.info div p {
+    /* အတွင်းရှိ စာသားကို ချိန်ညှိရန် */
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Browse More Button */
+.browse {
+    text-align: center;
+    margin-top:35px;
+}
+
+.browse button {
+    background-color: #00B98E;
+    height: 50px;
+    color: white;
+    border-radius: 5px;
+    width: 200px;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    transition: 1s;
+}
+
+.browse button:hover {
+    opacity: 0.7;
+}
+
+/* Global Styles (HTML ၏အပြင်ဘက် မူရင်း CSS မှ ထည့်သွင်းထားသည်) */
+body {
+    margin-left: 100px;
+    margin-right: 100px;
+    float: left;
+}
+
+    * {
+        margin-top: 20px;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    footer {
+      background: #0c0c0f;
+      color: #ffffff;
+      padding: 60px 10%;
+      margin-top: 20px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+      margin-bottom: 40px;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      min-width: 220px;
+    }
+
+    .footer-logo {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .footer-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #c3c3c3;
+    }
+
+    .footer-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .footer-list {
+      list-style: none;
+    }
+
+    .footer-list li {
+      margin-bottom: 8px;
+    }
+
+    .footer-list a {
+      text-decoration: none;
+      color: #c3c3c3;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-list a:hover {
+      color: #ffffff;
+    }
+
+    .footer-contact-item {
+      font-size: 14px;
+      color: #c3c3c3;
+      margin-bottom: 10px;
+    }
+
+    .footer-contact-item span {
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2a2a2f;
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 13px;
+      color: #8d8d8d;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid #3a3a3f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 16px;
+      color: #ffffff;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .social-icon:hover {
+      background: #ffffff;
+      color: #0c0c0f;
+    }
+
+    @media (max-width: 768px) {
+      footer {
+        padding: 40px 6%;
+      }
+
+      .footer-top {
+        gap: 30px;
+      }
+    }

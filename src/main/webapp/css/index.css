@@ -1,0 +1,949 @@
+/* --- Global Styles --- */
+:root {
+    --primary-color: #2c003e; /* Vespera Purple */
+    --accent-color: #ffc107;  /* Gold/Yellow */
+    --light-bg: #f8f9fa;
+    --dark-text: #333;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--light-bg);
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Login Button အလှဆင်ခြင်း */
+.btn-login {
+    padding: 8px 20px !important; /* ဘေးဘယ်ညာ နည်းနည်းကျယ်စေတာ */
+    border-radius: 20px; /* ထောင့်လေးတွေကို ဝိုင်းစေတာ */
+    transition: all 0.3s ease; /* ပြောင်းလဲမှုတွေကို ညင်သာစေတာ */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Mouse တင်လိုက်ရင် (Hover) ဖြစ်မယ့်ပုံစံ */
+.btn-login:hover {
+    background-color: white; /* နောက်ခံ အဖြူပြောင်းမယ် */
+    color: #333 !important; /* စာသားအရောင်ကို အမည်းဘက်ပြောင်းမယ် */
+    box-shadow: 0px 4px 15px rgba(255, 255, 255, 0.3); /* အလင်းရောင် ဖြာထွက်တဲ့ effect */
+    transform: translateY(-2px); /* အပေါ်ကို နည်းနည်းလေး ကြွတက်လာစေတာ */
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: var(--primary-color);
+    padding: 15px 0;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Plogo h1 {
+    color: var(--accent-color);
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.navigation-menu .btn {
+    font-weight: 500;
+    transition: 0.3s;
+    border: none;
+    margin: 0 5px;
+}
+
+.navigation-menu .btn:hover {
+    color: var(--accent-color) !important;
+    transform: translateY(-2px);
+}
+
+/* --- Carousel / Hero --- */
+.carousel-item img {
+    height: 80vh;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+/* RESERVATION HERE! Button Styling */
+.cta-button {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%); /* တောက်ပတဲ့ Sky Blue Gradient */
+    color: #ffffff;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase; /* စာသားကို အကြီးပြောင်းမယ် */
+    letter-spacing: 2px; /* စာလုံးလေးတွေ နည်းနည်းခွာမယ် */
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* ပိုပြီး Smooth ဖြစ်တဲ့ Animation */
+    box-shadow: 0 10px 20px rgba(14, 165, 233, 0.3); /* အရိပ်ထည့်မယ် */
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    z-index: 1;
+}
+
+/* Mouse ထိလိုက်ရင် ဖြစ်မယ့် Effect */
+.cta-button:hover {
+    transform: translateY(-5px) scale(1.05); /* အပေါ်တက်ပြီး နည်းနည်းကြီးလာမယ် */
+    box-shadow: 0 15px 30px rgba(14, 165, 233, 0.4);
+    background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%); /* Gradient ကို ပြောင်းပြန်လှန်မယ် */
+}
+
+/* ခလုတ်ထဲမှာ အရောင်လက်လက်လေး ဖြတ်ပြေးတဲ့ Effect (Shine Effect) */
+.cta-button::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: 0.5s;
+    z-index: -1;
+}
+
+.cta-button:hover::after {
+    left: 100%;
+}
+
+/* နှိပ်လိုက်တဲ့အခါ */
+.cta-button:active {
+    transform: translateY(-2px) scale(0.98);
+}
+
+/* Hero Section ထဲက စာသားတွေနဲ့ အကွာအဝေး ညှိရန် */
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 30px;
+    font-weight: 900;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+/* --- Room Cards Design --- */
+.room-container {
+    padding: 50px 5%;
+}
+
+.sale h1 {
+    text-align: center;
+    border-left: 5px solid var(--accent-color);
+    padding-left: 15px;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+.slides {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.room-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.room-card:hover { transform: translateY(-10px); }
+
+.room-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.status-overlay {
+    background: rgba(0,0,0,0.6);
+    color: var(--accent-color);
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.action-area { padding: 20px; text-align: center; }
+
+.reser {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    font-weight: bold;
+}
+
+.reser:disabled { background: #ccc; cursor: not-allowed; }
+
+/* --- Logos Scrolling Animation --- */
+.logos {
+    overflow: hidden;
+    background: white;
+    padding: 30px 0;
+    white-space: nowrap;
+}
+
+.logos-slide img {
+    height: 50px;
+    margin: 0 40px;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+.logos-slide img:hover { opacity: 1; transform: scale(1.1); }
+
+/* --- Footer --- */
+footer {
+    background: #1a1a1a;
+    color: #bbb;
+    padding: 60px 5% 20px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-title { color: white; margin-bottom: 20px; }
+
+.footer-list { list-style: none; padding: 0; }
+
+.footer-list li a {
+    color: #bbb;
+    text-decoration: none;
+    line-height: 2;
+}
+
+.footer-list li a:hover { color: var(--accent-color); }
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-icons { display: flex; gap: 15px; }
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    background: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+}
+
+* {
+  margin: 0;       
+  padding: 0;        
+  box-sizing: border-box; 
+}
+
+/* Card Container */
+.room-card {
+    position: relative;
+    margin: 10px;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    background: #f9f9f9;
+    border: 2px solid transparent;
+}
+
+/* Available ဖြစ်တဲ့အခါ */
+.room-card.available {
+    border-color: #2ecc71;
+}
+
+/* Booked ဖြစ်တဲ့အခါ */
+.room-card.booked {
+    border-color: #e74c3c;
+    opacity: 0.8;
+}
+
+/* ပုံပေါ်က Status စာတန်း */
+.status-overlay {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+}
+
+.available .status-overlay {
+    background-color: #2ecc71; /* Green */
+}
+
+.booked .status-overlay {
+    background-color: #e74c3c; /* Red */
+}
+
+/* Button Styles */
+.reser {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.available .reser {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.booked .reser {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+
+body {
+  font-family: Arial, sans-serif; 
+  line-height: 1.6;               
+  background-color: #353434;       
+}
+
+/*HEADER STYLES*/
+header {
+  position: fixed;    /* Header ကို စာမျက်နှာပေါ်မှာ အမြဲမြင်နိုင်အောင် fixed ချထား */
+  width: 100%;       
+  z-index: 1000;      /* Header ကို အပေါ်ကွက်ပေါ်ပေါက်အောင် z-index မြင့်ပေး */
+  display: flex;      
+}
+
+.container-fluid {
+  display: flex;           
+  /* align-items: center;      */
+  padding: 10px 16px;      
+  background: #100f0fd5; 
+  margin-left: 10px;  
+}
+
+.Plogo {
+  position: relative;
+  width: 5px;
+  height: 30px;
+  margin-left: 20px;
+  margin-right: 200px ;
+  color: #fff;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.d-flex {
+  width: 30%;           
+  height: 30px; 
+  margin-top: 5px;        
+  margin-left:20px;
+}
+
+/* .btncart a{
+  margin-left: 11px;
+  text-decoration: none;
+  color: #333;
+  /* background-color: #de7070; */
+  /* font-size: 15px;
+  border-radius: 5px; */
+/* } */
+
+.btncart a:hover{
+  color:rgb(240, 233, 233);
+  cursor: pointer;
+}
+
+.navigation-menu a{
+  margin-left: 20px;
+  text-decoration: none;
+  color: #efebeb;
+  /* background-color: #0d0d0d; */
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.navigation-menu a:hover {
+  color: rgb(219, 44, 44); /* hover */
+  cursor: pointer;
+}
+
+.login-modal {
+  gap: 30px;
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5)}
+
+.btn {
+  background-color: #f0ecec;
+  margin-left: 20px;
+}
+
+
+.hero {
+  text-align: center;
+  margin-top: 0x;
+  padding: 64px 32px;
+  background-color: white;
+}
+
+.cta-button{
+    font-size: 15px;
+    background-color: #060606 ;
+    color: white;
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* .cta-button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+} */
+
+/* .parallax-image {
+  width: 100%;                      
+  height: 500px;
+  background-image: url('https://via.placeholder.com/1200x200'); 
+  background-attachment: fixed;          /* Parallax effect */
+  /* background-size: cover;
+  background-position: center;
+} */ */
+
+.carousel-item {
+  height: auto !important;
+}
+
+.carousel-item img {
+  height: 550px !important;   /* သင်လိုချင်သလို 100 / 150 / 200 ပြောင်း */
+  width: 100% !important;
+  object-fit: cover !important;
+}
+
+.carousel-control-prev-icon{
+    height: 20px;
+    width: 20px;
+    /* background-color: red; */
+    border-radius: 100%;
+}
+.carousel-control-next-icon{
+    height: 20px;
+    width: 20px;
+    /* background-color: red; */
+    border-radius: 100%;
+}
+
+.carousel-indicators [data-bs-target]{
+    height: 20px;
+    width: 20px;
+    background-color: blue;
+}
+
+.carousel-indicators{
+    bottom: 200px;
+    flex-direction: column;
+    position: absolute;
+}
+
+.col-4{
+  background-color: #de7070;
+
+}
+
+.reser{
+    margin-top: 7px;
+    font-size: 15px;
+    background-color: #93cae5 ;
+    color: rgb(5, 5, 5);
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*THUMBNAILS*/
+/* ===============Moving link================= */
+.logos {
+    width: 90%;
+    margin: auto;
+    overflow: hidden; /* screen အပြည့်အတိုင်းသာ ပေါ်ရန် အောက်ဘယ်ညာ scroll bar အသေ */
+    padding: 10px 0px; /* အထက်အောက် နဲ့ ဘယ်ညာအကွာဝေး */
+    background: #f2f2f2; /* အောက်ခံအရောင် */
+    white-space: nowrap; /* ဘေးတိုက် တစ်ဆက်တည်းပေါ်ရန် */
+    position: relative; /* လက်ရှိပတ်လမ်းအတိုင်း ထားရန် */
+}
+/* ----------header---------- */
+.header2 {
+    padding-top: 40px;
+    width: 80%;
+    margin: auto;
+    text-align: center; /* Header logo အလယ် တည့်တည့် ထားရန် */
+}
+.header2 img{
+    width: 100%; /* header logo size */
+}
+.header2 h1 {
+    font-size: 25px;
+}
+.header2 p {
+    margin-bottom: 20px;
+}
+/* ----------logos---------- */
+.logos:before,
+.logos:after { /* အပေါ်ဘောင်ကနေ အုပ်ဖို့အတွက် အရောင်ခြားထားတာ */
+    position: absolute; /* မူလ ပတ်လမ်း */
+    top: 0; /* အထက် */
+    width: 50px; /* အကျယ် */
+    height: 100%; /* အမြင့် */
+    content: ""; /* အလွတ် */
+    z-index: 2; /* အပေါ်ဆုံးလုပ် */
+}
+.logos:before { 
+    left: 0; /* ဘယ် */
+    background: linear-gradient(to left, rgba(255,255,255,0),rgb(252, 252, 252)); /*အရောင် */
+}
+.logos:after { 
+    right: 0; /* ညာ */
+    background: linear-gradient(to right, rgba(255,255,255,0),rgb(252, 252, 252)); /*အရောင် */
+}
+.logos:hover .logos-slide {
+    animation-play-state: paused; /* pointer တင်ရင် ရပ်မယ်။ */
+}
+.logos-slide {
+    display: inline-block; /* နောက်တစ်ခုကို တစ်ဆက်တည်းပေါ်ရန် */
+    white-space: nowrap; /* ဘေးတိုက် တစ်ဆက်တည်းပေါ်ရန် */
+    animation: 25s slide infinite linear; /* အချိန်၊ အမည်၊ အဆုံးမရှိ၊ အဖြောင့် */
+}
+.logos-slide img{
+    height: 200px; /* အမြင့်အကွာဝေး */
+    margin: 0 10px; /* logos ပုံရဲ့ဘယ်ညာအကွာဝေး */
+    border-radius: 100px;
+}
+@keyframes slide {
+    from{
+        transform: translateX(0); /* */
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* Arrows Styling */
+.arrow {
+  position: absolute;
+  top: 50%;
+  font-size: 30px;
+  cursor: pointer;
+  user-select: none;
+  transform: translateY(-50%);
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+
+.thumb1 img {
+  width: 250px;
+  height: 250px;
+  background-color: #fdfbfb;
+  margin: 0 10px;
+  border-radius: 120px;
+  /* justify-content: space-around; */
+}
+
+.thumb1:hover {
+  background-color: #aaa;
+  cursor: pointer;
+}
+
+.thumbletter{
+  text-align: center;
+}
+
+/*BANNER*/
+.banner {
+  background-color: #f8f8f8;
+  padding: 32px 0;
+  text-align: center;
+}
+
+/* SLIDER*/
+.slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow2 {
+  font-size: 32px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.sale{
+  text-align: center;
+}
+
+.slides {
+  display: flex;
+  gap: 50px;
+  padding: 0 16px;
+}
+
+.slide1 img{
+  width: 300px;
+  height: 250px;
+}
+
+.slide1 {
+  width: 300px;
+  height: 250px;
+  background-color: #ccc;
+}
+
+
+.nav-tab li{
+    padding-left: 30px;
+    display: inline-block;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.half{
+   margin-top: 30px;
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    background-color: rgb(238, 114, 114);
+    float: left;
+}
+
+.property{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 15px ;
+    background-color: #00B98E;
+    color: white;
+    cursor: pointer;
+}
+
+.property:hover{
+    opacity: 0.8;
+}
+
+.col1{
+    align-content: center;
+    width: 50%;
+    height: 630px;
+}
+
+.sent2{
+    font-size: 20px;
+}
+
+.sent1{
+    font-size: 60px;
+    font-weight: 100px;
+}
+
+.start{
+    font-size: 16px;
+    background-color: #00B98E ;
+    color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.row1{
+    display: inline-flex;
+}
+
+.col2 img{
+    width: 200%;
+    height: 500px;
+    margin-left: 10px;
+    margin-top: 30px;
+}
+
+/*LEAD MAGNET*/
+.lead-magnet {
+  text-align: center;
+  padding: 32px;
+  background-color: white;
+  margin-top: 20px;
+}
+
+.email-box {
+  margin-top: 16px;
+}
+
+.email-box input {
+  padding: 10px;
+  width: 200px;
+}
+
+.email-box button {
+  padding: 10px 20px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/*MAIN FOOTER STYLES*/
+footer {
+  background-color: #e86e7f;
+  color: #0c0202;
+  font-size: 14px;
+  padding: 32px;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  margin: 16px;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.footer-column a {
+  color: #080202;
+  text-decoration: none;
+  margin: 4px 0;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #3a4553;
+  padding: 16px;
+}
+
+.footer-bottom a {
+  color: #090101;
+  font-weight: bold;
+}
+
+.footer-settings {
+  margin: 16px 0;
+}
+
+.footer-settings select {
+  padding: 4px;
+  margin: 0 4px;
+}
+
+/*SECOND FOOTER (BOTTOM PART) STYLES*/
+footer {
+  background-color: #fff;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+}
+
+.footer-menu a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.design{
+  background-color: #e86e7f;
+}
+
+    * {
+        margin-top: 20px;
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    footer {
+      background: #0c0c0f;
+      color: #ffffff;
+      padding: 60px 10%;
+      margin-top: 20px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: space-between;
+      margin-bottom: 40px;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      min-width: 220px;
+    }
+
+    .footer-logo {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .footer-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #c3c3c3;
+    }
+
+    .footer-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .footer-list {
+      list-style: none;
+    }
+
+    .footer-list li {
+      margin-bottom: 8px;
+    }
+
+    .footer-list a {
+      text-decoration: none;
+      color: #c3c3c3;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-list a:hover {
+      color: #ffffff;
+    }
+
+    .footer-contact-item {
+      font-size: 14px;
+      color: #c3c3c3;
+      margin-bottom: 10px;
+    }
+
+    .footer-contact-item span {
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2a2a2f;
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 13px;
+      color: #8d8d8d;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid #3a3a3f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 16px;
+      color: #ffffff;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .social-icon:hover {
+      background: #ffffff;
+      color: #0c0c0f;
+    }
+
+    @media (max-width: 768px) {
+      footer {
+        padding: 40px 6%;
+      }
+
+      .footer-top {
+        gap: 30px;
+      }
+    }
+

@@ -1,0 +1,247 @@
+
+.head{
+    display: flex;
+}
+
+.leftH{
+    display: inline-block;
+    width: 800px;
+    height: 600px;
+    background-color: #122127ea;
+}
+.rightH{
+    display: inline-block;
+    width: 660px;
+    height: 600px;
+    background-color: #34b6addb;
+}
+
+.logoH{
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    padding-top: 20px;
+}
+.logoH img{
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    padding-right: 10px;
+}
+.logoH h2{
+    display: inline-block;
+    color: white;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 27px;
+}
+
+.leftH_box{
+    padding-top: 50px;
+    padding-left: 100px;
+}
+.leftH_box h1{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.leftH_box p{
+    color: white;
+    font-size: 20px;
+    padding-bottom: 25px;
+}
+.btn_about{
+    cursor: pointer;
+    color: white;
+    background-color: #ff4f5a;
+    border: none;
+    margin-right: 10px;
+    font-size: 16px;
+    width: 170px;
+    height: 50px;
+    transition: all .3s;
+}
+.btn_about:hover{
+    background-color: #12212700;
+    color: #ff4f5a;
+    border: 1px solid #ff4f5a;
+}
+.btn_get{
+    cursor: pointer;
+    font-size: 16px;
+    color: #122127ea;
+    background-color: white;
+    border: none;
+    width: 170px;
+    height: 50px;
+    transition: all .3s;
+}
+.btn_get:hover{
+    background-color: #12212700;
+    border: 1px solid white;
+    color: white;
+}
+.btn_larr, .btn_rarr{
+    cursor: pointer;
+    background-color: #42d0c6;
+    margin-right: 8px;
+    font-size: 30px;
+    color: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    position: relative;
+    right: 330px;
+    top: 140px;
+}
+.menuH{
+    margin-left: 590px;
+    margin-top: 10px;
+    background-color: #34b6ad00;
+    border: none;
+    cursor: pointer;
+}
+.menuH span{
+    display: block;
+    border-radius: 5px;
+    width: 35px;
+    height: 4px;
+    background-color: white;
+    margin: 7px 0;
+}
+.menuH .span2{
+    width: 18px;
+    margin-left: auto;
+}
+.rightH img{
+    margin-top: 20px;
+    margin-left: 50px;
+    width: 540px;
+    height: 450px;
+}
+.rightH p{
+    color: white;
+    margin-left: 580px;
+    font-size: 20px;
+}
+                                    /* middle White */
+.midWhite{
+    display: flex;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+.midWhite img{
+    display: inline-block;
+    margin-top: 100px;
+    margin-left: 100px;
+    width: 540px;
+    height: 450px;
+}
+.rightMidbox{
+    margin-left: 30px;
+    display: inline-block;
+    align-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.rightMidbox h2{
+    font-size: 33px;
+}
+.rightMidbox p{
+    font-size: 20px;
+}
+.btnread{
+    cursor: pointer;
+    color: white;
+    background-color: #ff4f5a;
+    border: none;
+    margin-right: 10px;
+    font-size: 16px;
+    width: 170px;
+    height: 50px;
+    transition: all .3s;
+}
+.btnread:hover {
+    border: 1px solid #ff4f5a;
+    color: #ff4f5a;
+    background-color: white;
+}
+.btnhire{
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    background-color: #122127ea;
+    border: none;
+    width: 170px;
+    height: 50px;
+    transition: all .3s;
+}
+.btnhire:hover{
+    color: #122127ea;
+    background-color: white;
+    border: 1px solid #122127ea;
+}
+                                        /* category */
+.midCat{
+    padding: 70px 0;
+    background-color: #34b6adf1;
+    color: white;
+}
+.midCat h1{
+    font-size: 35px;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 8px;
+    margin-bottom: 80px;
+}
+.catbox{
+    display: flex;
+    width: 100%;
+    font-size: 25px;
+}
+.catrow{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.catrow .col{
+    text-align: center;
+    justify-content: space-evenly;
+}
+                                /* animated company part white */
+.imgMeet{
+    padding-top: 60px;
+    display: flex;
+    justify-content: center;
+}
+.abCompany{
+    text-align: center;
+    padding-bottom: 50px;
+}
+.abCompany h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+}
+.abCompany p{
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+.abCompany button {
+    cursor: pointer;
+    color: white;
+    background-color: #ff4f5a;
+    border: none;
+    margin-right: 10px;
+    font-size: 16px;
+    width: 170px;
+    height: 50px;
+    transition: all .3s;
+}
+.abCompany button:hover {
+    border: 1px solid #ff4f5a;
+    color: #ff4f5a;
+    background-color: white;
+}
+

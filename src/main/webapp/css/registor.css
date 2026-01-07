@@ -1,0 +1,84 @@
+/* အဓိက အလယ်ဗဟို ညှိချက် */
+#intro {
+    /* Navbar နဲ့ မကပ်စေဘဲ အောက်ကို တွန်းချရန် */
+    margin-top: 0; 
+    padding-top: 100px !important; /* Navbar အမြင့်ပေါ်မူတည်ပြီး 80px ကနေ 100px အထိ ညှိနိုင်သည် */
+    
+    min-height: 100vh;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    background-color: #edeeef;
+    box-sizing: border-box;
+}
+
+/* Card ကို အလယ်တည့်တည့်မှာ ပုံသေသတ်မှတ်ခြင်း */
+.login-card {
+    max-width: 380px;
+    width: 90%;
+    margin: 0 auto !important; /* ဘယ်ညာ အလယ်ပို့ရန် */
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+/* "WELCOME TO REGISTER" စာသားအတွက် */
+.carousel-position-one h3 {
+    text-align: center;
+    padding-bottom: 0.8rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #333;
+    /* Login မှာပါတဲ့ မျဉ်းတားပုံစံမျိုး မလိုချင်ရင် border-bottom ကို ဖြုတ်နိုင်သည် */
+}
+
+/* Input အကွက်များ (Register က input များသဖြင့် အနည်းငယ် ပိုကျဉ်းပေးထားသည်) */
+.form-control, .form-select {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 8px 12px !important;
+    border-radius: 6px !important;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+/* ခလုတ်ကို Login ခလုတ်အတိုင်း အလယ်တည့်တည့်နှင့် အပြည့်ဖြစ်စေရန် */
+.btn-primary {
+    /* အကျယ်ကို Card အပြည့်ယူစေခြင်း */
+    width: 100% !important; 
+    max-width: 100% !important;
+    
+    /* Block element အဖြစ်ပြောင်းပြီး margin auto ဖြင့် အလယ်ညှိခြင်း */
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    
+    /* အပေါ်အောက် အကွာအဝေး */
+    margin-top: 25px !important;
+    margin-bottom: 10px !important;
+
+    /* ကျန်တဲ့ style များ */
+    padding: 12px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    background-color: #0d6efd !important;
+    color: white !important;
+    border: none !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* စာသားကို ခလုတ်ဗဟိုမှာ ရှိစေရန် */
+    text-align: center !important;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+
+.text-uppercase {
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px;
+}

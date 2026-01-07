@@ -1,0 +1,82 @@
+/* မျက်နှာပြင်တစ်ခုလုံး အလယ်ရောက်စေရန် */
+#intro {
+    /* height: 100vh;  <-- ဒါကို ဖြုတ်လိုက်ပါ သို့မဟုတ် ပိတ်လိုက်ပါ */
+    min-height: 70vh; /* Screen ရဲ့ ၇၀ ရာခိုင်နှုန်းလောက်ပဲ အနည်းဆုံးယူမယ် */
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    background-color: #edeeef;
+    
+    /* အပေါ်အောက် နေရာလွတ် (Padding) ကို သင့်တော်သလို ထည့်ပေးခြင်းဖြင့် Footer နဲ့ ကပ်သွားပါမယ် */
+    padding-top: 100px; 
+    padding-bottom: 50px; 
+}
+
+/* Card Design: Register နှင့် အတိုင်းအတာ တစ်ခုတည်းဖြစ်စေရန် */
+.login-card {
+    max-width: 350px; 
+    width: 90%;
+    padding: 30px; 
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid #dee2e6;
+}
+
+/* Input Fields: Card ဘောင်ထဲ ကွက်တိဝင်အောင် */
+.form-control {
+    width: 100% !important;
+    box-sizing: border-box !important; 
+    display: block;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Button: ခလုတ်ကို အလယ်တည့်တည့်နှင့် အပြည့်ဖြစ်စေရန် */
+.btn-primary {
+    /* အကျယ်ကို Card အပြည့်ယူစေခြင်း */
+    width: 100% !important; 
+    max-width: 100% !important;
+    
+    /* Block element အဖြစ်ပြောင်းပြီး margin auto ဖြင့် အလယ်ညှိခြင်း */
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    
+    /* အပေါ်အောက် အကွာအဝေး */
+    margin-top: 25px !important;
+    margin-bottom: 10px !important;
+
+    /* ကျန်တဲ့ style များ */
+    padding: 12px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    background-color: #0d6efd !important;
+    color: white !important;
+    border: none !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* စာသားကို ခလုတ်ဗဟိုမှာ ရှိစေရန် */
+    text-align: center !important;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+
+/* စာသားများ ဘယ်ကပ်ရန် */
+.text-start {
+    text-align: left !important;
+}
+
+.carousel-position-one h3 {
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #0d6efd;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
